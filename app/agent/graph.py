@@ -57,34 +57,55 @@ def retrieve_documents(state: AgentState):
 # GRADE RETRIEVED DOCUMENTS
 # --------------------------------------------------
 
+# --------------------------------------------------
+# GRADE RETRIEVED DOCUMENTS
+# --------------------------------------------------
+
+# --------------------------------------------------
+# GRADE RETRIEVED DOCUMENTS
+# --------------------------------------------------
+
 def grade_documents(state: AgentState):
-    """Filter retrieved documents using cosine distance."""
+    """Check overall query relevance, then retain supporting candidates."""
 
     documents = state["documents"]
 
     DISTANCE_THRESHOLD = 0.35
+    QUERY_RELEVANCE_THRESHOLD = 1.5
+    DOCUMENT_SCORE_THRESHOLD = 0.0
 
-    relevant_documents = [
-        document
-        for document in documents
-        if document["distance"] <= DISTANCE_THRESHOLD
-    ]
-
-    print(
-        "\nBest retrieval distance:",
-        min(
-            (doc["distance"] for doc in documents),
-            default=None,
-        ),
+    best_score = max(
+        (doc.get("rerank_score", float("-inf")) for doc in documents),
+        default=float("-inf"),
     )
 
+    # Reject the query when even its best result is weak.
+    if best_score < QUERY_RELEVANCE_THRESHOLD:
+        relevant_documents = []
+    else:
+        # Once the query is judged relevant, retain additional
+        # supporting sections needed to answer multi-part questions.
+        relevant_documents = [
+            document
+            for document in documents
+            if (
+                document.get("distance", 1.0) <= DISTANCE_THRESHOLD
+                and document.get("rerank_score", float("-inf"))
+                >= DOCUMENT_SCORE_THRESHOLD
+            )
+        ]
+
+    print("\nBest retrieval distance:", min(
+        (doc["distance"] for doc in documents),
+        default=None,
+    ))
+    print("Best reranker score:", best_score)
     print("Relevant documents:", len(relevant_documents))
 
     return {
         "documents": relevant_documents,
         "relevant": len(relevant_documents) > 0,
     }
-
 
 # --------------------------------------------------
 # REWRITE SEARCH QUERY
@@ -127,6 +148,7 @@ Return ONLY the rewritten search query.
 # GENERATE ANSWER
 # --------------------------------------------------
 
+
 def generate_answer(state: AgentState):
     """Generate an evidence-based answer with accurate source citations."""
 
@@ -152,10 +174,48 @@ Content:
 
     context = "\n".join(context_parts)
 
+    # Build an explicit list of exact citation references.
+    citation_references = "\n".join(
+        (
+            f"Document title: {document['metadata']['title']}\n"
+            f"Exact section path: {document['metadata']['section_path']}"
+        )
+        for document in documents
+    )
+
     prompt = f"""
 You are a company knowledge assistant.
 
 Answer the question using ONLY the evidence in the supplied documents.
+
+EXACT CITATION REFERENCES:
+
+{citation_references}
+
+You MUST copy the document title and section path exactly
+from the citation references above.
+
+Do not shorten, abbreviate, paraphrase, or modify them.
+
+CITATION RULES — STRICT:
+
+1. Every citation must use the exact document title and exact
+   section_path from the retrieved document metadata.
+
+2. The section_path must be copied in full. Never shorten it
+   to only the final heading.
+
+3. For example, if metadata contains:
+   title = "Salary Bands and Compensation"
+   section_path = "Salary Bands and Compensation > Band Structure"
+
+   The citation MUST be:
+   [Source: Salary Bands and Compensation, Section: Salary Bands and Compensation > Band Structure]
+
+4. Never construct, abbreviate, paraphrase, or invent citation paths.
+
+5. If multiple retrieved sections support the answer, cite each relevant
+   section separately.
 
 STRICT INSTRUCTIONS:
 
@@ -373,9 +433,11 @@ and at least 3 written vendor quotes.
 Each source must have its own citation.
 
 DOCUMENTS:
+
 {context}
 
 QUESTION:
+
 {state['question']}
 
 Return a complete factual answer followed by its source citations.
@@ -403,6 +465,7 @@ Never return only a citation.
         return {"answer": "I don't know"}
 
     return {"answer": answer}
+
 
 
 # --------------------------------------------------

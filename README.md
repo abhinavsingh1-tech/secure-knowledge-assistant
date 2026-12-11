@@ -1,17 +1,18 @@
 # Secure Knowledge Assistant
 
-A team-aware AI knowledge assistant that answers questions using internal company documents. It combines document ingestion, semantic vector retrieval, metadata filtering, LangGraph orchestration, and an MCP server.
+A team-aware AI knowledge assistant that answers questions using internal company documents. It combines section-aware document ingestion, semantic vector retrieval, metadata-based access control, reranking, LangGraph orchestration, and an MCP server.
 
 ## Features
 
 - **Document ingestion:** Parses Markdown documents and splits them into sections while preserving document metadata.
 - **Metadata preservation:** Retains document title, ID, team, date, version, and section hierarchy.
 - **Semantic retrieval:** Generates embeddings using Ollama and retrieves relevant sections from ChromaDB using cosine similarity.
-- **Relevance filtering:** Filters retrieved sections using a configurable cosine-distance threshold.
+- **Relevance filtering:** Filters retrieved sections using configurable relevance and cosine-distance thresholds.
+- **Reranking:** Uses a CrossEncoder model to rerank retrieved sections based on query relevance.
 - **Team-based access control:** Restricts retrieval according to the authenticated user's team.
 - **LangGraph agent:** Retrieves, evaluates, and generates answers, with one query-rewrite attempt when needed.
 - **Source citations:** Returns document names and section references with answers.
-- **MCP server:** Exposes three knowledge retrieval tools.
+- **MCP server:** Exposes exactly three knowledge retrieval tools.
 - **FastAPI:** Provides an authenticated REST API.
 - **Audit logging:** Records API and MCP tool activity.
 - **Docker Compose:** Runs the application in a container.
@@ -33,7 +34,8 @@ flowchart TD
     R --> ACL[Team Access Filter]
     ACL --> E
     E --> F[Cosine Distance Filtering]
-    F --> G{Relevant Results?}
+    F --> RR[CrossEncoder Reranking]
+    RR --> G{Relevant Results?}
 
     G -->|Yes| GEN[Answer Generation]
     G -->|No| RW[Query Rewrite - Once]
@@ -44,18 +46,20 @@ flowchart TD
     API --> U
 
     MCP[MCP Client] --> MS[MCP Server]
-    MS --> ACL
+    MS --> MA[MCP API Key Authentication]
+    MA --> ACL
 ```
 
 ## Technology Stack
 
 | Component | Technology |
 |---|---|
-| Programming language | Python |
+| Programming language | Python 3.12 |
 | API | FastAPI |
 | Agent orchestration | LangGraph |
 | Language model | Qwen 2.5 3B |
 | Embedding model | Nomic Embed Text |
+| Reranking model | CrossEncoder (MS MARCO MiniLM) |
 | Vector database | ChromaDB |
 | Model runtime | Ollama |
 | MCP server | FastMCP |
@@ -103,6 +107,8 @@ ollama pull qwen2.5:3b
 ollama pull nomic-embed-text
 ```
 
+The CrossEncoder reranking model is downloaded automatically when required.
+
 ## Configuration
 
 Create a `.env` file in the project root using `.env.example` as a template.
@@ -113,17 +119,16 @@ Configure the API keys:
 HR_API_KEY=your-hr-api-key
 FINANCE_API_KEY=your-finance-api-key
 GENERAL_API_KEY=your-general-api-key
-MCP_API_KEY=your-mcp-api-key
 ```
 
-Use unique, secure values for your actual deployment.
+Use unique, secure values for your actual deployment. Do not commit `.env` or actual API keys to the repository.
 
 ## Run with Docker Compose
 
-Build and start the application:
+Ensure Docker Desktop and Ollama are running, then build and start the application:
 
 ```powershell
-docker compose up --build
+docker compose up --build -d
 ```
 
 The API will be available at:
@@ -144,7 +149,7 @@ Stop the application:
 docker compose down
 ```
 
-**Ollama connectivity:** The Docker Compose configuration connects to Ollama running on the host through `host.docker.internal:11434`. Ensure Ollama is running and reachable from the container.
+**Ollama connectivity:** Docker Compose connects to Ollama running on the host through `host.docker.internal:11434`. Ensure Ollama is running and the required models are available.
 
 ## REST API
 
@@ -229,7 +234,7 @@ The MCP server uses standard input/output (stdio) transport.
 Run the test suite:
 
 ```powershell
-pytest -v
+python -m pytest -v
 ```
 
 Run the evaluation:
@@ -238,7 +243,22 @@ Run the evaluation:
 python -m evaluation.run_evaluation
 ```
 
-The evaluation suite contains 44 questions and achieved **44/44 passing tests (100%)** in the latest recorded run.
+The evaluation suite contains **45 questions** covering answer accuracy, source retrieval, and team-based access restrictions.
+
+Latest recorded evaluation:
+
+| Metric | Result |
+|---|---:|
+| Total questions | 45 |
+| Passed | 43 |
+| Failed | 2 |
+| Accuracy | **95.56%** |
+
+Detailed results are saved to:
+
+```text
+evaluation/results/evaluation_results.json
+```
 
 ## Security
 

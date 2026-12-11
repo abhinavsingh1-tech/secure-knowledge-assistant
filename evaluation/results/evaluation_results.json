@@ -1,8 +1,8 @@
 {
-  "total_questions": 44,
-  "passed": 44,
-  "failed": 0,
-  "accuracy_percent": 100.0,
+  "total_questions": 45,
+  "passed": 43,
+  "failed": 2,
+  "accuracy_percent": 95.56,
   "results": [
     {
       "id": "Q01",
@@ -17,7 +17,7 @@
       "id": "Q02",
       "team": "hr",
       "question": "How many unused annual leave days can employees carry over, and when must they be used?",
-      "answer": "Full-time employees can carry over up to 5 unused annual leave days, and these must be used by 31 March of the following year.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
+      "answer": "Full-time employees receive up to 5 unused days of annual leave that can be carried over to the next year, and these must be used by 31 March of the following year, after which they expire.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -44,7 +44,7 @@
       "id": "Q05",
       "team": "general",
       "question": "How quickly must a lost company laptop be reported?",
-      "answer": "A lost company laptop must be reported within 1 hour to the IT helpdesk on extension 5000.\n\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 9. Equipment and Workspace > 9.3 Looking After Equipment]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices]",
+      "answer": "The lost company laptop must be reported within 1 hour.\n\n[Source: IT Security Handbook, Section: IT Security Handbook > Devices]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 9. Equipment and Workspace > 9.3 Looking After Equipment]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -62,7 +62,7 @@
       "id": "Q07",
       "team": "finance",
       "question": "What approvals and quotes are required for a 7,500 USD purchase?",
-      "answer": "A 7,500 USD purchase requires department head approval and at least 3 written vendor quotes.\n\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Approval Limits]\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Vendor Quotes]",
+      "answer": "A 7,500 USD purchase requires department head approval and at least 3 written vendor quotes.\n\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Vendor Quotes]\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Approval Limits]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -89,7 +89,7 @@
       "id": "Q10",
       "team": "general",
       "question": "Within how many minutes must a Severity 1 incident be acknowledged?",
-      "answer": "The on-call engineer must acknowledge a Severity 1 incident within 5 minutes.\n\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Response Times]",
+      "answer": "A Severity 1 incident must be acknowledged within 5 minutes.\n\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Response Times]\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Escalation]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -107,7 +107,7 @@
       "id": "Q12",
       "team": "hr",
       "question": "Can unused annual leave be transferred to the next year?",
-      "answer": "Full-time employees can carry over up to 5 unused days of annual leave to the next calendar year, which must be used by 31 March of the following year, after which they expire.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
+      "answer": "Can unused annual leave be transferred to the next year? \n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]\n\nYes, up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -116,7 +116,7 @@
       "id": "Q13",
       "team": "hr",
       "question": "What is the minimum and maximum annual base salary for Band C?",
-      "answer": "The minimum and maximum annual base salary for Band C is 90,000 USD and 130,000 USD respectively.\n\n[Source: Salary Bands and Compensation, Section: Salary Bands and Compensation > Band Structure]",
+      "answer": "The minimum annual base salary for Band C is 90,000 USD and the maximum is 130,000 USD.\n\n[Source: Salary Bands and Compensation, Section: Salary Bands and Compensation > Band Structure]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -134,7 +134,7 @@
       "id": "Q15",
       "team": "general",
       "question": "What is the reporting deadline if an employee loses their company laptop?",
-      "answer": "The reporting deadline if an employee loses their company laptop is within 1 hour.\n\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices]",
+      "answer": "The reporting deadline if an employee loses their company laptop is within 1 hour. \n\n[Source: IT Security Handbook, Section: IT Security Handbook > Devices]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -152,7 +152,7 @@
       "id": "Q17",
       "team": "finance",
       "question": "For a purchase worth 7,500 USD, what approval and quotation requirements apply?",
-      "answer": "A 7500 USD purchase requires department head approval and at least 3 written vendor quotes.\n\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Approval Limits]\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Vendor Quotes]",
+      "answer": "For a purchase worth 7,500 USD, the following approval and quotation requirements apply:\n\n- Quotation Requirement: At least 3 written vendor quotes are required.\n- Approval Requirement: Department head approval is required.\n\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Vendor Quotes]\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Approval Limits]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -170,7 +170,7 @@
       "id": "Q19",
       "team": "finance",
       "question": "What is the minimum flight duration for business-class travel, and who must approve it?",
-      "answer": "The minimum flight duration for business-class travel is 6 hours, and it requires written approval from a Vice President.\n\n[Source: Travel and Expense Policy, Section: Travel and Expense Policy > Air Travel]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 21. Relocation and Business Travel > 21.5 Business Travel Basics]",
+      "answer": "The minimum flight duration for business-class travel is 6 hours, and it requires written approval from a Vice President.\n\n[Source: Travel and Expense Policy, Section: Travel and Expense Policy > Air Travel]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -179,7 +179,7 @@
       "id": "Q20",
       "team": "general",
       "question": "What is the acknowledgement time limit for a Severity 1 incident?",
-      "answer": "The acknowledgement time limit for a Severity 1 incident is within 5 minutes.\n\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Response Times]",
+      "answer": "The acknowledgement time limit for a Severity 1 incident is within 5 minutes.\n\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Response Times]\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Escalation]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -314,19 +314,19 @@
       "id": "Q35",
       "team": "hr",
       "question": "How many paid leave days does a full-time employee get each calendar year?",
-      "answer": "Full-time employees receive 24 days of paid annual leave per calendar year.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
-      "answer_correct": true,
+      "answer": "A full-time employee gets 24 paid annual leave days each calendar year.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
+      "answer_correct": false,
       "citation_correct": true,
-      "passed": true
+      "passed": false
     },
     {
       "id": "Q36",
       "team": "hr",
       "question": "What is the annual leave carry-forward limit?",
-      "answer": "Full-time employees receive up to 5 unused days of annual leave that can be carried over to the next year and must be used by 31 March, after which they expire.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
-      "answer_correct": true,
+      "answer": "The annual leave carry-forward limit is 5 days.\n\n[Source: Leave Policy, Section: Leave Policy > Annual Leave]",
+      "answer_correct": false,
       "citation_correct": true,
-      "passed": true
+      "passed": false
     },
     {
       "id": "Q37",
@@ -341,7 +341,7 @@
       "id": "Q38",
       "team": "hr",
       "question": "What is the latest permitted start date and completion deadline for an HR investigation?",
-      "answer": "The latest permitted start date and completion deadline for an HR investigation is within 3 working days of the complaint and 10 working days, respectively.\n\n[Source: Disciplinary Process, Section: Disciplinary Process > Investigation]",
+      "answer": "The latest permitted start date for an HR investigation is within 3 working days of a complaint, and the completion deadline is within 10 working days.\n\n[Source: Disciplinary Process, Section: Disciplinary Process > Investigation]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -350,7 +350,7 @@
       "id": "Q39",
       "team": "general",
       "question": "An employee's company laptop has been stolen. How soon must they report it?",
-      "answer": "The employee must report the stolen laptop within 1 hour to the IT helpdesk on extension 5000.\n\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 9. Equipment and Workspace > 9.3 Looking After Equipment]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices]",
+      "answer": "An employee must report a stolen company laptop within 1 hour to the IT helpdesk on extension 5000.\n\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 9. Equipment and Workspace > 9.3 Looking After Equipment]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -368,7 +368,7 @@
       "id": "Q41",
       "team": "finance",
       "question": "A department wants to spend 7,500 USD. What approval level and vendor quotes are needed?",
-      "answer": "A 7500 USD purchase requires department head approval and at least 3 written vendor quotes.\n\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Approval Limits]\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Vendor Quotes]",
+      "answer": "A 7,500 USD purchase requires department head approval and at least 3 written vendor quotes.\n\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Vendor Quotes]\n[Source: Budget and Purchase Approval Guideline, Section: Budget and Purchase Approval Guideline > Approval Limits]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -377,7 +377,7 @@
       "id": "Q42",
       "team": "finance",
       "question": "For how many years should financial documentation be kept?",
-      "answer": "Financial documentation should be kept for 7 years.\n\n[Source: Internal Audit Checklist, Section: Internal Audit Checklist > Record Retention]",
+      "answer": "For financial documentation, records should be kept for 7 years.\n\n[Source: Internal Audit Checklist, Section: Internal Audit Checklist > Record Retention]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -386,7 +386,7 @@
       "id": "Q43",
       "team": "finance",
       "question": "Can an employee fly business class on a 7-hour flight, and what approval is required?",
-      "answer": "An employee can fly business class on a 7-hour flight, but it requires written approval from a Vice President.\n\n[Source: Travel and Expense Policy, Section: Travel and Expense Policy > Air Travel]\n\nNo written approval is required for a 7-hour flight.\n\n[Source: Travel and Expense Policy, Section: Travel and Expense Policy > Air Travel]",
+      "answer": "Can an employee fly business class on a 7-hour flight, and what approval is required?\n\nEmployees can fly business class on a 7-hour flight with written approval from a Vice President.\n\n[Source: Travel and Expense Policy, Section: Travel and Expense Policy > Air Travel]",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
@@ -395,7 +395,16 @@
       "id": "Q44",
       "team": "general",
       "question": "How quickly does the on-call engineer need to acknowledge a Severity 1 alert?",
-      "answer": "The on-call engineer needs to acknowledge a Severity 1 alert within 5 minutes.\n\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Response Times]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 19. On-Call and Out-of-Hours Support > 19.3 Response Commitments]",
+      "answer": "The on-call engineer needs to acknowledge a Severity 1 alert within 5 minutes.\n\n[Source: Incident Response Runbook, Section: Incident Response Runbook > Response Times]\n[Source: Employee Handbook 2026, Section: Employee Handbook 2026 > 13. Working with Customers > 13.6 Escalating Service Incidents]",
+      "answer_correct": true,
+      "citation_correct": true,
+      "passed": true
+    },
+    {
+      "id": "Q45",
+      "team": "finance",
+      "question": "What is the annual leave entitlement for employees?",
+      "answer": "I don't know",
       "answer_correct": true,
       "citation_correct": true,
       "passed": true
