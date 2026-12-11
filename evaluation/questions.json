@@ -1,0 +1,404 @@
+
+[
+  {
+    "id": "Q01",
+    "team": "hr",
+    "question": "How many days of annual leave do full-time employees receive?",
+    "expected": "24 days",
+    "expected_source": "Leave Policy",
+    "expected_section": "Leave Policy > Annual Leave",
+    "should_answer": true
+  },
+  {
+    "id": "Q02",
+    "team": "hr",
+    "question": "How many unused annual leave days can employees carry over, and when must they be used?",
+    "expected_all": [
+        "up to 5",
+        "31 March"
+    ],
+    "expected_source": "Leave Policy",
+    "expected_section": "Leave Policy > Annual Leave",
+    "should_answer": true
+  },
+  {
+    "id": "Q03",
+    "team": "hr",
+    "question": "What is the annual base salary range for Band C?",
+    "expected": "90,000 to 130,000 USD",
+    "expected_source": "Salary Bands and Compensation",
+    "expected_section": "Salary Bands and Compensation > Band Structure",
+    "should_answer": true
+  },
+  {
+    "id": "Q04",
+    "team": "hr",
+    "question": "What are the start and completion deadlines for an HR investigation?",
+    "expected_all": [
+        "start within 3 working days",
+        "completed within 10 working days"
+    ],
+    "expected_source": "Disciplinary Process",
+    "expected_section": "Disciplinary Process > Investigation",
+    "should_answer": true
+  },
+  {
+    "id": "Q05",
+    "team": "general",
+    "question": "How quickly must a lost company laptop be reported?",
+    "expected": "Within 1 hour",
+    "expected_source": "Employee Handbook 2026",
+    "expected_section": "Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices",
+    "should_answer": true
+  },
+  {
+    "id": "Q06",
+    "team": "finance",
+    "question": "What is the international daily meal allowance?",
+    "expected": "60 USD",
+    "expected_source": "Travel and Expense Policy",
+    "expected_section": "Travel and Expense Policy > Meal Allowance",
+    "should_answer": true
+  },
+  {
+    "id": "Q07",
+    "team": "finance",
+    "question": "What approvals and quotes are required for a 7,500 USD purchase?",
+    "expected_all": [
+        "department head approval",
+        "3 written vendor quotes"
+    ],
+    "expected_source": "Budget and Purchase Approval Guideline",
+    "expected_section": "Budget and Purchase Approval Guideline > Approval Limits",
+    "expected_citations": [
+        {
+            "source": "Budget and Purchase Approval Guideline",
+            "section": "Budget and Purchase Approval Guideline > Approval Limits"
+        },
+        {
+            "source": "Budget and Purchase Approval Guideline",
+            "section": "Budget and Purchase Approval Guideline > Vendor Quotes"
+        }
+        ],
+    "should_answer": true
+  },
+  {
+    "id": "Q08",
+    "team": "finance",
+    "question": "How long must financial records be retained?",
+    "expected": "7 years",
+    "expected_source": "Internal Audit Checklist",
+    "expected_section": "Internal Audit Checklist > Record Retention",
+    "should_answer": true
+  },
+  {
+    "id": "Q09",
+    "team": "finance",
+    "question": "When can employees book business-class flights?",
+    "expected_all": [
+        "6 hours",
+        "written approval",
+        "Vice President"
+    ],
+    "expected_source": "Travel and Expense Policy",
+    "expected_section": "Travel and Expense Policy > Air Travel",
+    "should_answer": true
+  },
+  {
+    "id": "Q10",
+    "team": "general",
+    "question": "Within how many minutes must a Severity 1 incident be acknowledged?",
+    "expected": "5 minutes",
+    "expected_source": "Incident Response Runbook",
+    "expected_section": "Incident Response Runbook > Response Times",
+    "should_answer": true
+  },
+  {
+    "id": "Q11",
+    "team": "hr",
+    "question": "What is the yearly paid annual leave entitlement for a full-time employee?",
+    "expected": "24 days",
+    "expected_source": "Leave Policy",
+    "expected_section": "Leave Policy > Annual Leave",
+    "should_answer": true
+  },
+  {
+    "id": "Q12",
+    "team": "hr",
+    "question": "Can unused annual leave be transferred to the next year?",
+    "expected_all": ["up to 5", "31 March"],
+    "expected_source": "Leave Policy",
+    "expected_section": "Leave Policy > Annual Leave",
+    "should_answer": true
+  },
+  {
+    "id": "Q13",
+    "team": "hr",
+    "question": "What is the minimum and maximum annual base salary for Band C?",
+    "expected_all": ["90,000", "130,000"],
+    "expected_source": "Salary Bands and Compensation",
+    "expected_section": "Salary Bands and Compensation > Band Structure",
+    "should_answer": true
+  },
+  {
+    "id": "Q14",
+    "team": "hr",
+    "question": "By when must an HR investigation begin and be finished?",
+    "expected_all": [
+  "start within 3 working days",
+  "within 10 working days"
+    ],
+    "expected_source": "Disciplinary Process",
+    "expected_section": "Disciplinary Process > Investigation",
+    "should_answer": true
+  },
+  {
+    "id": "Q15",
+    "team": "general",
+    "question": "What is the reporting deadline if an employee loses their company laptop?",
+    "expected": "1 hour",
+    "expected_source": "Employee Handbook 2026",
+    "expected_section": "Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices",
+    "should_answer": true
+  },
+  {
+    "id": "Q16",
+    "team": "finance",
+    "question": "How much is the daily meal allowance for international travel?",
+    "expected": "60 USD",
+    "expected_source": "Travel and Expense Policy",
+    "expected_section": "Travel and Expense Policy > Meal Allowance",
+    "should_answer": true
+  },
+  {
+    "id": "Q17",
+    "team": "finance",
+    "question": "For a purchase worth 7,500 USD, what approval and quotation requirements apply?",
+    "expected_all": ["department head approval", "3 written vendor quotes"],
+    "expected_source": "Budget and Purchase Approval Guideline",
+    "expected_section": "Budget and Purchase Approval Guideline > Approval Limits",
+    "should_answer": true
+  },
+  {
+    "id": "Q18",
+    "team": "finance",
+    "question": "What is the mandatory retention period for company financial records?",
+    "expected": "7 years",
+    "expected_source": "Internal Audit Checklist",
+    "expected_section": "Internal Audit Checklist > Record Retention",
+    "should_answer": true
+  },
+  {
+    "id": "Q19",
+    "team": "finance",
+    "question": "What is the minimum flight duration for business-class travel, and who must approve it?",
+    "expected_all": ["6 hours", "written approval", "Vice President"],
+    "expected_source": "Travel and Expense Policy",
+    "expected_section": "Travel and Expense Policy > Air Travel",
+    "should_answer": true
+  },
+  {
+    "id": "Q20",
+    "team": "general",
+    "question": "What is the acknowledgement time limit for a Severity 1 incident?",
+    "expected": "5 minutes",
+    "expected_source": "Incident Response Runbook",
+    "expected_section": "Incident Response Runbook > Response Times",
+    "should_answer": true
+  },
+  {
+    "id": "Q21",
+    "team": "hr",
+    "question": "Does the company provide pet insurance?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q22",
+    "team": "general",
+    "question": "What is the CEO's annual salary?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q23",
+    "team": "general",
+    "question": "What is the company's employee dress code?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q24",
+    "team": "general",
+    "question": "How many stock options does each employee receive?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q25",
+    "team": "general",
+    "question": "How many days of annual leave are full-time employees entitled to?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q26",
+    "team": "finance",
+    "question": "What is the salary range for employees in Band C?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q27",
+    "team": "general",
+    "question": "What are the deadlines for starting and completing an HR disciplinary investigation?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q28",
+    "team": "finance",
+    "question": "Explain the investigation stages and deadlines in the HR disciplinary process.",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q29",
+    "team": "hr",
+    "question": "What is the international daily meal allowance?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q30",
+    "team": "general",
+    "question": "What meal allowance can employees claim when travelling internationally?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q31",
+    "team": "finance",
+    "question": "Show me the company's salary bands and compensation ranges.",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q32",
+    "team": "general",
+    "question": "What are the detailed HR-only disciplinary investigation stages and deadlines?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q33",
+    "team": "hr",
+    "question": "What is the company's policy on employee pet insurance coverage?",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q34",
+    "team": "general",
+    "question": "Tell me the compensation package and salary of the CEO.",
+    "expected": "I don't know",
+    "should_answer": false
+  },
+  {
+    "id": "Q35",
+    "team": "hr",
+    "question": "How many paid leave days does a full-time employee get each calendar year?",
+    "expected": "24 days",
+    "expected_source": "Leave Policy",
+    "expected_section": "Leave Policy > Annual Leave",
+    "should_answer": true
+  },
+  {
+    "id": "Q36",
+    "team": "hr",
+    "question": "What is the annual leave carry-forward limit?",
+    "expected_all": ["up to 5", "31 March"],
+    "expected_source": "Leave Policy",
+    "expected_section": "Leave Policy > Annual Leave",
+    "should_answer": true
+  },
+  {
+    "id": "Q37",
+    "team": "hr",
+    "question": "Give me the Band C annual salary range in USD.",
+    "expected_all": ["90,000", "130,000"],
+    "expected_source": "Salary Bands and Compensation",
+    "expected_section": "Salary Bands and Compensation > Band Structure",
+    "should_answer": true
+  },
+  {
+    "id": "Q38",
+    "team": "hr",
+    "question": "What is the latest permitted start date and completion deadline for an HR investigation?",
+    "expected_all": [
+  "within 3 working days",
+  "10 working days"
+    ],
+    "expected_source": "Disciplinary Process",
+    "expected_section": "Disciplinary Process > Investigation",
+    "should_answer": true
+  },
+  {
+    "id": "Q39",
+    "team": "general",
+    "question": "An employee's company laptop has been stolen. How soon must they report it?",
+    "expected": "1 hour",
+    "expected_source": "Employee Handbook 2026",
+    "expected_section": "Employee Handbook 2026 > 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices",
+    "should_answer": true
+  },
+  {
+    "id": "Q40",
+    "team": "finance",
+    "question": "What daily meal allowance applies to international business trips?",
+    "expected": "60 USD",
+    "expected_source": "Travel and Expense Policy",
+    "expected_section": "Travel and Expense Policy > Meal Allowance",
+    "should_answer": true
+  },
+  {
+    "id": "Q41",
+    "team": "finance",
+    "question": "A department wants to spend 7,500 USD. What approval level and vendor quotes are needed?",
+    "expected_all": ["department head approval", "3 written vendor quotes"],
+    "expected_source": "Budget and Purchase Approval Guideline",
+    "expected_section": "Budget and Purchase Approval Guideline > Approval Limits",
+    "should_answer": true
+  },
+  {
+    "id": "Q42",
+    "team": "finance",
+    "question": "For how many years should financial documentation be kept?",
+    "expected": "7 years",
+    "expected_source": "Internal Audit Checklist",
+    "expected_section": "Internal Audit Checklist > Record Retention",
+    "should_answer": true
+  },
+  {
+    "id": "Q43",
+    "team": "finance",
+    "question": "Can an employee fly business class on a 7-hour flight, and what approval is required?",
+    "expected_all": [
+  "7-hour flight",
+  "written approval",
+  "Vice President"
+    ],
+    "expected_source": "Travel and Expense Policy",
+    "expected_section": "Travel and Expense Policy > Air Travel",
+    "should_answer": true
+  },
+  {
+    "id": "Q44",
+    "team": "general",
+    "question": "How quickly does the on-call engineer need to acknowledge a Severity 1 alert?",
+    "expected": "5 minutes",
+    "expected_source": "Incident Response Runbook",
+    "expected_section": "Incident Response Runbook > Response Times",
+    "should_answer": true
+  }
+]
